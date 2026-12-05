@@ -107,7 +107,7 @@ header{position:relative;z-index:3}
 .arrows button{width:54px;height:54px;border-radius:99px;border:1.5px solid #6E5574;background:transparent;color:#fff;cursor:pointer;display:grid;place-items:center;transition:background .2s ease,border-color .2s ease}
 .arrows button:hover{background:var(--violet);border-color:var(--violet)}
 
-@media (max-width:560px){.hero-art{display:none}.hero{padding-bottom:28px;gap:0}.hero h1{font-size:52px}.hero-copy{gap:14px}.hero .lead{font-size:16px!important}.nav{padding-top:14px;padding-bottom:14px;gap:12px}.nav nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 12px;width:100%}.nav nav a{display:flex;align-items:center;min-height:44px;padding:0;font-size:15px;white-space:nowrap}.showcase{padding-top:32px}.showcase .lead{display:none}.slide img{width:auto;height:auto;max-width:84vw;max-height:60vh}.dots{display:none}.car-ui{justify-content:flex-end}}
+@media (max-width:560px){.hero-art{display:none}.hero{padding-bottom:28px;gap:0}.hero h1{font-size:52px}.hero-copy{gap:14px}.hero .lead{font-size:16px!important}.nav{padding-top:14px;padding-bottom:14px;gap:12px}.nav nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 12px;width:100%}.nav nav a{display:flex;align-items:center;min-height:44px;padding:0;font-size:15px;white-space:nowrap}.nav nav a:last-child{grid-column:1/-1}.showcase{padding-top:32px}.showcase .lead{display:none}.slide img{width:auto;height:auto;max-width:84vw;max-height:60vh}.dots{display:none}.car-ui{justify-content:flex-end}}
 /* danza */
 .danza{background:var(--sand);padding:120px 0;position:relative;overflow:hidden}
 .danza .zig2{position:absolute;inset:0;width:100%;height:100%}
@@ -180,6 +180,23 @@ footer{background:#2A0B2E;color:#CDBBD3;padding:28px 24px;text-align:center;font
 .icon-btn{width:52px;height:52px;flex:0 0 52px;border-radius:99px;border:2px solid var(--plum);color:var(--plum);display:grid;place-items:center;transition:background .2s ease,color .2s ease,transform .2s ease}.icon-btn:hover{background:var(--plum);color:#fff;transform:translateY(-2px)}
 .contact-logo img{width:min(100%,280px);height:auto}
 @media (max-width:560px){.contact-logo img{width:190px}}
+/* futbol */
+.futbol{background:#0E2A1F;color:#EAF3EC;padding:110px 0;position:relative;overflow:hidden}
+.futbol .zig3{position:absolute;inset:0;width:100%;height:100%}
+.futbol .wrap{position:relative}
+.futbol .kicker{color:#9BE07A}
+.futbol .h2{color:#fff}
+.futbol .lead{color:#B9D4C2}
+.trip{margin:0 0 36px;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.trip img{width:100%;height:auto}
+.trip figcaption,.fcard figcaption{font-family:'Oswald',sans-serif;font-weight:300;letter-spacing:.14em;font-size:14px;color:#B9D4C2;text-transform:uppercase;padding-top:14px}
+.trip figcaption{background:#0E2A1F}
+.grid-futbol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+@media (max-width:900px){.grid-futbol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fcard{margin:0}
+.fcard .ph{overflow:hidden;border-radius:10px;aspect-ratio:3/4;background:#173A2C}
+.fcard .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.fcard:hover .ph img{transform:scale(1.04)}
 /* reveal */
 .rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
 .rv.in{opacity:1;transform:none}
@@ -197,6 +214,7 @@ footer{background:#2A0B2E;color:#CDBBD3;padding:28px 24px;text-align:center;font
     <a href="#obras">Trabajos</a>
     <a href="#servicios">Servicios</a>
     <a href="#danza">Serie danza</a>
+    <a href="#futbol">Fútbol</a>
     <a href="#galeria">Galería</a>
     <a href="#contacto">Contacto</a>
     <a href="https://tienda.mutarvisuales.com.ar/" style="color:var(--violet);font-weight:700">Mi tienda</a>
@@ -240,14 +258,11 @@ footer{background:#2A0B2E;color:#CDBBD3;padding:28px 24px;text-align:center;font
     <div class="track" id="track" tabindex="0" aria-label="Trabajos, desplazable">
       <figure class="slide"><img src="img/retrato-tri.jpg" alt="Retrato ilustrado con gorro y humo, enmarcado en madera clara"><figcaption>Retrato · humo y sombra</figcaption></figure>
       <figure class="slide"><img loading="lazy" src="img/retrato-sabri-enmarcado.jpg" alt="Retrato ilustrado de Sabri en pareja, enmarcado en madera bordó junto a una lámina chica y la tarjeta de Mutar"><figcaption>Retrato de Sabri</figcaption></figure>
-      <figure class="slide"><img loading="lazy" src="img/los-andes.jpg" alt="Hincha de Los Andes de espaldas en la cancha, en marco rojo"><figcaption>Los Andes · desde la tribuna</figcaption></figure>
       <figure class="slide"><img loading="lazy" src="img/evita.jpg" alt="Ilustración de Evita hablando al micrófono con una cita"><figcaption>Evita · cita ilustrada</figcaption></figure>
       <figure class="slide"><img loading="lazy" src="img/abuela.jpg" alt="Pañuelo formado por la frase «Luche como abuela» en dos tamaños"><figcaption>Memoria, verdad y justicia</figcaption></figure>
       <figure class="slide"><img loading="lazy" src="img/retrato-diego-seleccion.jpg" alt="Retrato ilustrado de Diego con la camiseta de la Selección Argentina"><figcaption>Retrato del Diego</figcaption></figure>
-      <figure class="slide"><img loading="lazy" src="img/cala-amor.jpg" alt="Cuadro con escudo del C.A.L.A. y la frase «Que me van a hablar de amor»"><figcaption>C.A.L.A. · ganando las calles</figcaption></figure>
       <figure class="slide"><img loading="lazy" src="img/retrato-charly-enmarcado.jpg" alt="Dos cuadros enmarcados en negro con variantes del retrato ilustrado de Charly"><figcaption>Retrato de Charly</figcaption></figure>
       <figure class="slide"><img loading="lazy" src="img/fiorito.jpg" alt="Cuadro «Fiorito» con señalador y tarjeta"><figcaption>Fiorito · cartel de barrio</figcaption></figure>
-      <figure class="slide"><img loading="lazy" src="img/cala-siempre.jpg" alt="Cuadro «Ayer, hoy y siempre» del C.A.L.A. en marco rojo"><figcaption>Ayer, hoy y siempre</figcaption></figure>
       <figure class="slide"><img loading="lazy" src="img/dibujos-pared.jpg" alt="Dos cuadros con dibujos en línea colgados en la pared"><figcaption>Dibujos en línea</figcaption></figure>
       <figure class="slide"><img loading="lazy" src="img/perrocuadro.jpg" alt="Retrato de perro en marco de madera"><figcaption>Retrato de mascota</figcaption></figure>
     </div>
@@ -312,6 +327,27 @@ footer{background:#2A0B2E;color:#CDBBD3;padding:28px 24px;text-align:center;font
     <div class="danza-band rv">
       <figure class="wide"><img loading="lazy" src="img/danza-estudio.jpg" alt="Alumnas del estudio sosteniendo los cuadros contra la pared"></figure>
       <figure class="side"><img loading="lazy" src="img/danza-detalle.jpg" alt="Detalle de la ilustración de una bailarina"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- FUTBOL -->
+<section id="futbol" class="futbol">
+  <svg class="zig3" viewBox="0 0 1200 900" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,60 820,140 300,360 1200,600 1200,680 160,410 640,210 0,130" fill="#12352A"/></svg>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <p class="kicker">Cuadros futboleros</p>
+        <h2 class="display h2">Fútbol</h2>
+      </div>
+      <p class="lead">Escudos, ídolos y tribunas: la pasión hecha cuadro.</p>
+    </div>
+    <figure class="trip rv"><img loading="lazy" src="img/futbol-triptico.jpg" alt="Tríptico de tres cuadros con la tribuna de Los Andes alentando, ilustrada en rojo y blanco"><figcaption>Tríptico de la tribuna</figcaption></figure>
+    <div class="grid-futbol">
+      <figure class="fcard rv"><div class="ph"><img loading="lazy" src="img/futbol-escudo-cala.jpg" alt="Cuadro con el escudo del C.A.L.A. sobre franjas celestes y grises"></div><figcaption>Escudo C.A.L.A.</figcaption></figure>
+      <figure class="fcard rv"><div class="ph"><img loading="lazy" src="img/futbol-messi.jpg" alt="Cuadro de Messi de espaldas festejando con la camiseta de la Selección"></div><figcaption>Messi</figcaption></figure>
+      <figure class="fcard rv"><div class="ph"><img loading="lazy" src="img/futbol-diego.jpg" alt="Cuadro de Diego corriendo con la pelota, con la frase ta-ta-ta"></div><figcaption>Diego · ta-ta-ta</figcaption></figure>
+      <figure class="fcard rv"><div class="ph"><img loading="lazy" src="img/los-andes.jpg" alt="Cuadro de una hincha de Los Andes de espaldas en la tribuna, en marco rojo"></div><figcaption>Los Andes</figcaption></figure>
     </div>
   </div>
 </section>
