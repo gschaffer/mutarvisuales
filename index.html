@@ -15,7 +15,6 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Mutar Visuales", "alternateName": ["Mutar", "mutar.visuales"], "url": "https://www.mutarvisuales.com.ar/", "logo": "https://www.mutarvisuales.com.ar/img/logo.png", "description": "Arte digital: ilustración, retratos, collage digital, cuadros personalizados y diseño gráfico por encargo en Lomas de Zamora, Buenos Aires.", "telephone": "+54 9 11 4938-0848", "email": "mutar.visuales@gmail.com", "areaServed": "Lomas de Zamora, Buenos Aires, Argentina", "sameAs": ["https://www.instagram.com/mutar.visuales/", "https://tienda.mutarvisuales.com.ar/"]}</script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
 <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -179,6 +178,8 @@ footer{background:#2A0B2E;color:#CDBBD3;padding:28px 24px;text-align:center;font
 .wa-float:hover .tip,.wa-float:focus-visible .tip{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.wa-float::before{animation:none}}
 .icon-btn{width:52px;height:52px;flex:0 0 52px;border-radius:99px;border:2px solid var(--plum);color:var(--plum);display:grid;place-items:center;transition:background .2s ease,color .2s ease,transform .2s ease}.icon-btn:hover{background:var(--plum);color:#fff;transform:translateY(-2px)}
+.contact-logo img{width:min(100%,280px);height:auto}
+@media (max-width:560px){.contact-logo img{width:190px}}
 /* reveal */
 .rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
 .rv.in{opacity:1;transform:none}
@@ -189,7 +190,7 @@ footer{background:#2A0B2E;color:#CDBBD3;padding:28px 24px;text-align:center;font
 
 <header class="wrap nav">
   <a class="brand" href="#inicio">
-    <svg width="40" height="34" viewBox="0 0 400 340" aria-hidden="true"><polygon points="120,60 300,60 210,230" fill="#B6ACB4"/><polygon points="46,0 58,0 66,262 4,262" fill="#3B1240"/><polygon points="342,0 354,0 396,262 334,262" fill="#3B1240"/><polyline points="84,30 314,62 122,176 314,290 84,322" fill="none" stroke="#7B2C8F" stroke-width="32"/></svg>
+    <img src="img/simbolo-header.png" alt="" width="47" height="40" style="width:47px;height:40px">
     <span>MUTAR</span>
   </a>
   <nav aria-label="Principal">
@@ -381,10 +382,8 @@ footer{background:#2A0B2E;color:#CDBBD3;padding:28px 24px;text-align:center;font
           mutar.visuales@gmail.com</a>
       </div>
     </div>
-    <div style="flex:1 1 260px;display:flex;flex-direction:column;align-items:center;gap:18px">
-      <svg width="220" height="190" viewBox="0 0 400 340" role="img" aria-label="Logo de Mutar Visuales"><polygon points="120,60 300,60 210,230" fill="#8E8189"/><polygon points="46,0 58,0 66,262 4,262" fill="#FFFFFF"/><polygon points="342,0 354,0 396,262 334,262" fill="#FFFFFF"/><polyline points="84,30 314,62 122,176 314,290 84,322" fill="none" stroke="#B565D0" stroke-width="32"/></svg>
-      <span style="font-family:'Oswald',sans-serif;letter-spacing:.5em;font-size:26px">MUTAR</span>
-      <span style="font-family:'Oswald',sans-serif;font-weight:300;letter-spacing:.6em;font-size:14px;color:#D6B6E2">VISUALES</span>
+    <div class="contact-logo" style="flex:1 1 260px;display:flex;justify-content:center">
+      <img src="img/isologo-claro.png" alt="Isologo de Mutar Visuales" loading="lazy">
     </div>
   </div>
 </section>
